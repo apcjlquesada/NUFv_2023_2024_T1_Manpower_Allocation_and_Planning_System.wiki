@@ -1,7 +1,70 @@
 =1. PROJECT TITLE=
 
-<h2 style="text-align:center"> T1 Manpower Allocation and Planning System </h2>
+<h2 style="text-align:center"> Manpower Allocation and Planning System </h2>
 
 =2. PROJECT MEMBERS=
 
 ==2.1 Project Professor==
+{| class="wikitable"
+|-
+! NAME
+! EMAIL
+|-
+| Jose Eugenio L. Quesada
+| jlquesada@apc.edu.ph
+|}
+
+==2.2 Project Adviser==
+{| class="wikitable"
+|-
+! NAME
+! EMAIL
+|-
+| Christopher T. Carpio
+| -
+|}
+==2.3 Project Team==
+{| class="wikitable"
+|-
+! NAME
+| ROLE
+! EMAIL
+|-
+| John Carlo C. Macorol
+| Project Manager
+| Macoroljc@student.apc.edu.ph
+|-
+| Romel Espineda
+| Product Owner
+| -
+|-
+| Jerico B. Rodriguez
+| Developer
+| Rodriguezjb@student.apc.edu.ph
+|-
+|-
+| Martin Gabrielle E. Restua
+| Developer
+| Restuame@student.apc.edu.ph
+|-
+| Lindsey R. Rimorin
+| Documentation Manager
+| Rimorinlr@student.apc.edu.ph
+|}
+
+=3. COMPANY PROFILE=
+Traves Maintenance and Services Incorporated is a company that offers installation, troubleshooting, and repair & maintenance of air-conditioning, refrigeration, and kitchen equipment.  It was established on September 11, 2015, and it is currently located at 90b Stanford St., Brgy E. Rodriquez, Cubao, Quezon City. They are currently providing their services to known companies and businesses here in the Philippines, such as Jollibee Food Corporation, SM Department Store, Global Payments Inc., and 7-Eleven.
+
+Traves Maintenance and Services Inc. depend on their Manpower. And having a problem with it will really have a significant impact on the company’s business operation. Currently, Traves Maintenance and Services Inc. is having trouble with the deployment of its manpower. The business's current process of assigning workers is slow since they are only using the Messenger Application and it causes delays in deploying workers to their service. The company also currently uses a printed service report which adds workload for their service operations documentation. This current business process prohibits the company in terms of scalability due to its inefficiency and will also cause a big problem in the future when they plan to expand or when the business grows larger. The developers aim is to introduce a new business process for the company by creating a new system to solve the business issues of the company regarding their manpower allocation, manpower planning, and business project documentation. With MAPS, Traves Maintenance and Services Inc. will have a new system where they can easily assign workers for their services efficiently. 
+
+
+=4. BUSINESS CASE=
+
+=5. PROJECT CHARTER=
+
+=6. STAKEHOLDER MANAGEMENT STRATEGY=
+
+=7. SCOPE MANAGEMENT PLAN=
+=8. COST MANAGEMENT PLAN=
+=9. SCHEDULE MANAGEMENT PLAN=
+=CONTINUATION=
