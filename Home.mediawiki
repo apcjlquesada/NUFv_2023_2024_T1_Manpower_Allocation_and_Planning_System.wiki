@@ -151,9 +151,50 @@ The following constraints pertain to the Manpower Allocation and Planning System
 * All hardware and software must be purchased in accordance with the allocated budget and timeline
 
 ===4.4.6 Major Project Milestones===
-===4.4.7 Strategic Alignment===
-===4.4.8 Cost Benefit Analysis===
+{| class="wikitable"
+| Project Start
+| 04/11/2023
+|-
+| Complete Solution Design
+| 06/14/2023
+|-
+| Acquire Hardware and Software
+| 06/30/2023
+|-
+| Complete Solution Simulation with New Hardware/Software
+| 07/07/2023
+|-
+| Complete Solution Simulation and Testing
+| 07/14/2023
+|-
+| Deploy Solution
+| 08/23/2023
+|-
+| Project Complete
+| 11/28/2023
+|-
+|}
 
+===4.4.7 Strategic Alignment===
+This Project supports the plan of the company to scale and generate more profit in 2 years’ time. Implementing this system will streamline most processes and alleviate the problems in record keeping.
+
+===4.4.8 Cost Benefit Analysis===
+Here is the projected cost of the project based on the estimated component’s price on the market
+
+{| class="wikitable"
+| Sever Hardware Components
+| ₱25,000
+|-
+| Backup and Redundancy
+| ₱7,000
+|-
+| Software Licenses
+| ₱2,000
+|-
+| Development Fee
+| ₱100,000
+|-
+|}
 =5. PROJECT CHARTER=
 
 =6. STAKEHOLDER MANAGEMENT STRATEGY=
