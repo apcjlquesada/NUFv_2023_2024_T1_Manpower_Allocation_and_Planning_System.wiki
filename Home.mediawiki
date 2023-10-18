@@ -194,6 +194,8 @@ Here is the projected cost of the project based on the estimated component’s p
 | Development Fee
 | ₱100,000
 |-
+| Total
+| ₱134,000
 |}
 =5. PROJECT CHARTER=
 
