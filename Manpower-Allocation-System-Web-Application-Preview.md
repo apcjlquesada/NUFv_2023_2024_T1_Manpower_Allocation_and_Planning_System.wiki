@@ -11,7 +11,7 @@
 
 ![OverviewSupervisor](https://github.com/apcjlquesada/NUFv_2023_2024_T1_Manpower_Allocation_and_Planning_System/assets/130653261/489e9b0b-0fd7-4b02-9132-03357f905134)
 
-### Supervisor 0verview
+### Supervisor Overview
 
 ![OverviewCoordinator](https://github.com/apcjlquesada/NUFv_2023_2024_T1_Manpower_Allocation_and_Planning_System/assets/130653261/013ceff5-d14e-4b5d-8a98-2fd092db1da3)
 
