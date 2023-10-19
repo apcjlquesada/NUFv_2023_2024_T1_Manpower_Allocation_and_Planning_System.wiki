@@ -198,8 +198,257 @@ Here is the projected cost of the project based on the estimated component’s p
 | ₱134,000
 |}
 =5. PROJECT CHARTER=
+==5.1 Executive Summary==
+Traves Maintenance and Services Incorporated faces challenges in planning manpower allocation due to a lack of scheduling and monitoring tools. This results in missed opportunities for 20 additional services per week, impacting profitability. Moreover, issues with lost or damaged Service Reports raise concerns about project contracts and potential profit losses. To support the company's expansion goals, the proposed Manpower Allocation and Planning System will integrate record-keeping with project scheduling.
+
+The integrated system will provide an efficient platform for project planning, resource allocation, and monitoring. By combining record-keeping functionalities, it improves documentation accuracy and contract compliance. Enhanced project scheduling and monitoring capabilities enable Traves Maintenance and Services Incorporated to seize more service opportunities, increase revenue, and drive profitability.
+
+Implementing the Manpower Allocation and Planning System streamlines operations, overcomes hurdles, and positions Traves Maintenance and Services Incorporated for successful expansion. The integrated system improves efficiency, contract management, and boosts profitability in the market.
+
+==5.2 Project Purpose Justification==
+Difficulties in effectively planning manpower allocation due to lack of scheduling and monitoring tools had led the company to miss out on opportunities that had prevented the company from expansion. Additionally, issues with lost or damaged Service Reports raise concerns about project contracts and potential profit losses.
+
+===5.2.1 Business Need/Case===
+To support the company's expansion goals, we propose implementing the Manpower Allocation and Planning System. This integrated system will streamline project planning, resource allocation, and monitoring. By integrating record-keeping, it improves documentation accuracy and contract compliance. The system's enhanced project scheduling and monitoring capabilities enable the company to seize more service opportunities, increase revenue, and drive profitability.
+
+===5.2.2 Business Objectives===
+The business objectives for this project are in direct support of our corporate strategic plan to improve IT security and reduce costs associated with loss and waste.  
+
+* Increased Revenue:  Allows the company to take on 20 additional services per week.
+* Improved Documentation: Record and backup all Service Reports and integrate it in the system.
+* Expansion Readiness: Positions the company for future expansions and growth opportunities.
+
+==5.3 Project Description==
+MAPS will provide a more streamlined business operation by providing tools for scheduling and record planning.  Due to the nature of services the company provides, MAPS will utilize a web application that could be accessed by employees inside and outside the company’s premises. All hardware and software will be integrated into the company’s current IT platforms in order to establish increased security while allowing all systems and processes to continue without interruption.  
+
+===5.3.1 Project Objectives and Success Criteria===
+* Define requirements: Analyze manpower allocation needs and document system requirements within 30 days.
+*Develop system: Design and build a scalable system architecture, software modules, and databases within 120 days.
+* Test and validate: Conduct rigorous testing, addressing any issues, within 60 days.
+* Deployment and integration: Deploy the system across the organization, integrating with existing processes within 60 days.
+* Ongoing support: Provide post-implementation support, maintenance, and updates.
+
+By achieving these objectives, the Manpower Allocation and Planning System will be successfully implemented within 365 days.
+
+===5.3.2 Requirements===
+This project must meet the following list of requirements in order to achieve success.  
+* The solution must be tested in the IT lab prior to deployment
+* Solution must be implemented without disruption to operations
+* The Employees should be trained beforehand and test the process in an experimental group.
+
+Additional requirements may be added as necessary, with project sponsor approval, as the project moves forward.
+
+===5.3.3 Constraints===
+The following constraints pertain to the Manpower Allocation and Planning System project:
+* All security hardware and software must be compatible with our current IT platforms
+* All hardware and software must be purchased in accordance with the allocated budget and timeline
+
+===5.3.4 Assumptions===
+The following are a list of assumptions.  Upon agreement and signature of this document, all parties acknowledge that these assumptions are true and correct:
+* This project has the full support of the project sponsor, stakeholders, and all departments
+* The purpose of this project will be communicated throughout the company prior to deployment
+* The IT manager will provide additional resources if necessary
+
+===5.3.5 Preliminary Scope Statement===
+The Manpower Allocation and Planning System project aims to enhance the scheduling and record-keeping system across the organization. The project team will manage all personnel, hardware, and software resources. Project activities will be separate from daily operations, with testing conducted in the IT laboratory. The project manager will handle allocated funding, while additional funding requires sponsor approval. The project concludes with the successful testing and deployment of the system, submission of a final report, distribution of technical documentation, and submission of future considerations to the VP of Technology.
+
+==5.4 Risks==
+The following risks for the Manpower Allocation and Planning System project have been identified. The project manager will employ appropriate risk mitigation strategies to minimize the likelihood of these risks:
+* Operational disruption during system deployment
+* Potential security breaches by external threats to the system's integrity
+* Human Error in development and during operations
+
+==5.5 Project Deliverables==
+The following deliverables must be achieved upon the successful completion of the Manpower Allocation and Planning System project. Any changes to these deliverables require approval from the project sponsor:
+
+* Fully implemented Manpower Allocation and Planning System
+* Setting up of servers for the project.
+* Comprehensive technical documentation for the system
+* Recommendation list for future considerations in manpower allocation and planning
+
+==5.6 Summary Milestones Schedule==
+The project Summary Milestone Schedule is presented below.  As requirements are more clearly defined this schedule may be modified.  Any changes will be communicated through project status meetings by the project manager.
+
+
+{| class="wikitable"
+|+ Summary Milestone Schedule – List key project milestones relative to project start
+|-
+| Project Milestone
+| Target date (mm/dd/yyyy)
+|-
+| Project Start
+| 04/11/2023
+|-
+| Complete Solution Design
+| 06/14/2023
+|-
+| Acquire Hardware and Software
+| 06/30/2023
+|-
+| Complete Solution Simulation with New Hardware/Software
+| 07/07/2023
+|-
+| Complete Solution Simulation and Testing
+| 07/14/2023
+|-
+| Deploy Solution
+| 08/23/2023
+|-
+| Project Complete
+| 11/28/2023
+|}
+
+==5.7 Summary Budget==
+The following table contains a summary budget based on the planned cost components and estimated costs required for successful completion of the project.
+
+
+{| class="wikitable"
+|+ Summary Budget - List component project costs
+|-
+| Project Component
+| Component Cost
+|-
+| Server Hardware Components
+| ₱25,000
+|-
+| Backup and Redundancy
+| ₱7,000
+|-
+| Software Licenses
+| ₱2,000
+|-
+| Development Fee (3 Developers, 1 Project Manager, 800 hours)
+| ₱100,000
+|-
+| Total
+| ₱134,000
+|}
+
+==5.8 Project Approval Requirements==
+Success for the Manpower Allocation and Planning System project will be achieved upon the complete deployment of a thoroughly tested system, including the distribution of comprehensive technical documentation, within the specified time and budget constraints outlined in this charter. Moreover, this success criterion encompasses the provision of a recommendation list for future considerations in manpower allocation and planning, recognizing the need for the system to adapt and address future challenges. The final approval and determination of project completion will be authorized by the Project Sponsor, Traves Maintenance and Services Incorporated, who will assess the project's achievement against the defined objectives.
+
+==5.9 Project Manager==
+John Carlo Macorol is named Project Manager for the duration of the MAPS Project.  Mr. Macorol’s responsibility is to manage all project tasks, scheduling, and communication regarding the MAPS project.  His team, consisting of 3 IT developers.  Mr. Macorol will coordinate all resources.  Mr. Macorol is authorized to approve all budget expenditures up to, and including, the allocated budget amounts.  Any additional funding must be requested through the Project Sponsor, Traves Maintenance and Services Incorporated.  Mr. Macorol will provide weekly updates to the Project Sponsor.  
 
 =6. STAKEHOLDER MANAGEMENT STRATEGY=
+===6.1 Introduction===
+The Stakeholder Management Strategy is a crucial component of the project management approach for the implementation of the web-based system at Traves Maintenance and Services Incorporated. Effectively managing stakeholders is essential for the success of any project and should never be overlooked. It allows for gaining support, anticipating potential challenges, and addressing conflicts or competing objectives among stakeholders.
+
+The goals and objectives of the Stakeholder Management Strategy are to ensure that all stakeholders are identified, engaged, and managed throughout the project's lifecycle. By doing so, the project team aims to:
+
+'''Gain Support:''' Engaging stakeholders from the early stages of the project helps build support and buy-in for the proposed web-based system. By involving stakeholders in the decision-making process and addressing their concerns, the project team can foster a sense of ownership and commitment to the project's success.
+
+'''Anticipate Resistance:''' Identifying potential sources of resistance or opposition among stakeholders is crucial for effective project management. By understanding stakeholders' perspectives, concerns, and competing objectives, the project team can proactively address these issues and mitigate potential conflicts that may arise during the implementation phase.
+
+'''Manage Expectations:''' Stakeholders often have different expectations and requirements from a project. The Stakeholder Management Strategy aims to identify and understand these expectations, ensuring that they are effectively managed and aligned with the project's objectives. Clear communication and regular updates help manage stakeholder expectations and minimize misunderstandings.
+
+'''Foster Collaboration:''' Effective stakeholder management promotes collaboration and cooperation among different stakeholder groups. By creating a platform for open communication, the project team can encourage stakeholders to work together towards a common goal, enhancing the overall success of the project.
+
+'''Mitigate Risks:''' Stakeholder management helps identify potential risks and challenges that may impact the project's success. By actively engaging stakeholders, the project team can anticipate and address these risks, minimizing their impact and ensuring a smoother project implementation.
+
+Proper stakeholder management is a fundamental aspect of project management, and its importance cannot be overstated. By implementing a robust Stakeholder Management Strategy, Traves Maintenance and Services Incorporated can navigate potential obstacles, gain stakeholder support, and ensure the successful implementation of the web-based system.
+
+===6.2 Identify Stakeholders===
+The identification of stakeholders is a critical step in the Stakeholder Management Strategy for the successful implementation of the web-based system at Traves Maintenance and Services Incorporated. The project team will employ a comprehensive methodology to ensure that all stakeholders, regardless of their significance, are identified and categorized appropriately. This approach is crucial as omitting stakeholders can lead to unforeseen obstacles and delays during the project's lifecycle.
+
+The methodology for stakeholder identification will involve the following steps:
+
+'''Stakeholder Mapping:''' The project team will conduct a thorough analysis of the company's internal and external environment to identify individuals, groups, or organizations that have a vested interest in or are affected by the project. This mapping exercise will help identify stakeholders from various departments, such as management, employees, clients, developers, suppliers, shareholders, regulatory authorities, competitors, and the local community.
+
+'''Stakeholder Definition:''' Once stakeholders are identified, the project team will define each stakeholder's role, influence, and level of interest in the project. This will help categorize stakeholders based on their importance and impact on the project's success. Stakeholders will be classified as primary stakeholders (directly affected by the project), secondary stakeholders (indirectly affected), or key stakeholders (with significant influence or interest).
+
+'''Stakeholder Engagement:''' After stakeholders are identified and categorized, the project team will develop a tailored approach to engage and communicate with each stakeholder group. This may involve regular meetings, feedback sessions, surveys, or other communication channels to ensure that stakeholders are informed, involved, and supportive of the project's objectives.
+
+'''Continuous Monitoring:''' Stakeholder identification is an ongoing process throughout the project's lifecycle. The project team will continuously monitor and reassess stakeholders to identify any new stakeholders that may emerge or changes in stakeholder dynamics. This will help address any evolving needs, concerns, or expectations and ensure effective stakeholder management throughout the project.
+
+Great care and effort will be dedicated to this step of the Stakeholder Management Strategy to ensure that all stakeholders are identified, regardless of their significance. By employing a comprehensive methodology, Traves Maintenance and Services Incorporated can proactively manage stakeholder expectations, address concerns, and mitigate potential obstacles that may arise during the implementation of the web-based system.
+
+===6.3 Key Stakeholders===
+In the context of the project to develop a web-based system for Traves Maintenance and Services Incorporated, several key stakeholders have been identified. These stakeholders have been determined to be key due to their potential influence over the project and the impact the project may have on them. Additionally, their involvement and feedback are crucial for effective communication and management throughout the project's lifecycle.
+
+The key stakeholders for this project include:
+
+# Company Owner: The owner of Traves Maintenance and Services Incorporated is a key stakeholder as they have a vested interest in the success and profitability of the company. They will benefit from the improved efficiency of the business process and the potential for expansion and increased client base.
+# Management Team: The management team, including the supervisor and coordinators, are key stakeholders as they are responsible for overseeing the daily operations and scheduling of technicians. The web-based system will greatly assist them in manpower allocation, planning, and task delegation, leading to improved communication and performance.
+# Technicians: The technicians themselves are key stakeholders as they will be directly impacted by the implementation of the web-based system. The system will provide them with clear assignments, schedules, and job progress tracking, making their jobs more manageable and planned.
+# Clients: Rely on Traves for maintenance and services. A more efficient Traves supports reliable service delivery.
+
+{| class="wikitable"
+|+ Stakeholder Register / Profile
+|-
+| Name
+| Position
+| Internal/External
+| Project Role
+| Contact Information
+|-
+| Romel Espineda
+| President
+| Internal
+| Project Sponsor
+| respineda28@yahoo.com
+|-
+| Raymond Pacia
+| Supervisor
+| Internal
+| Internal user of the system
+| travesmain@gmail.com
+|-
+| Traves Coordinators
+| Coordinators
+| Internal
+| Internal user of the system
+| travesmain@gmail.com
+|-
+| Traves Technicians
+| Technicians
+| Internal
+| Internal user of the system
+| travesmain@gmail.com
+|-
+| Traves Contractee
+| Traves Client
+| External
+| Potential External user of the system
+| none
+|}
+
+===6.4 Stakeholder Analysis===
+By conducting this analysis, the project team can identify key stakeholders, understand their level of influence and power, and assess their potential impact on the project. This stakeholder analysis is crucial to understand the impact each stakeholder may have on the project's success. Identified stakeholders, the project team will categorize and group them based on their level of power, influence, and involvement in the project. 
+
+{| class="wikitable"
+|-
+| Name
+| Power/Interest
+| Current engagement
+| Potential Management Strategies
+|-
+| Romel Espineda
+| High/High
+| Supportive
+| Romel is very obliging and agreeable. He does not ask frequently but he likes to be updated about the current progress. Always communicate the project’s progress and keep him updated with development in order to keep him informed and engaged.
+|-
+| Raymond Pacia
+| High/Low
+| Neutral
+| Raymond is experienced with managing the employees and their current system. It would be in in everyone’s advantage   to make him aware of the possible changes will help him be on top of managing and communicating with him will help generate insights that would be helpful to the project. 
+|-
+| Traves Coordinators
+| Low/High
+| Neutral
+| They coordinate with the clients and also micromanage tasks that are needed by the technicians and supervisor. They should be made aware about the project’s development to make them adjust and adapt to it early. They can also help generate ideas that will help the project.
+|-
+| Traves Technicians
+| Low/Low
+| Neutral
+| They are deployed for the services. It would be necessary to let them know about the project’s development to familiarize them.
+|-
+| Traves Contractee
+| High/Low
+| Neutral
+| They are the main client of the company who takes Traves as a contractor.  Notifying them about the project would be discreet and to one’s advantage for future references.  
+|}
+
 
 =7. SCOPE MANAGEMENT PLAN=
 =8. COST MANAGEMENT PLAN=
