@@ -416,6 +416,8 @@ The key stakeholders for this project include:
 ===6.4 Stakeholder Analysis===
 By conducting this analysis, the project team can identify key stakeholders, understand their level of influence and power, and assess their potential impact on the project. This stakeholder analysis is crucial to understand the impact each stakeholder may have on the project's success. Identified stakeholders, the project team will categorize and group them based on their level of power, influence, and involvement in the project. 
 
+![image](https://github.com/apcjlquesada/NUFv_2023_2024_T1_Manpower_Allocation_and_Planning_System/assets/130653261/15a2a0eb-eda5-4c3d-aa22-eabd22266812)
+
 {| class="wikitable"
 |-
 | Name
@@ -449,8 +451,8 @@ By conducting this analysis, the project team can identify key stakeholders, und
 | They are the main client of the company who takes Traves as a contractor.  Notifying them about the project would be discreet and to one’s advantage for future references.  
 |}
 
-===6.4 Power Interest Grid for Stakeholder Analysis===
-![image](https://github.com/apcjlquesada/NUFv_2023_2024_T1_Manpower_Allocation_and_Planning_System/assets/130653261/15a2a0eb-eda5-4c3d-aa22-eabd22266812)
+
+
 
 
 =7. SCOPE MANAGEMENT PLAN=
