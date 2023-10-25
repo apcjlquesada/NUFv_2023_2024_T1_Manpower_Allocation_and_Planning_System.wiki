@@ -549,12 +549,63 @@ The following constraints will impact the project:
 # Availability of resources such as workforce. 
 
 ==7.6 Work Breakdown Structure==
+'''Introduction'''
+
+The Manpower Allocation and Planning System is a tool designed to improve the record keeping and streamline the scheduling and allocation of Manpower. By offering these functionalities into a single platform, Manpower Allocation and Planning system will help provide the company with better record integrity and put more forethought in planning services in a more efficient process. This system’s vision is to help the company to accommodate more projects with less confusion and effort. 
+
+To further clarify the scope and objectives of the Manpower Allocation and Planning System project, a Work Breakdown Structure (WBS) has been developed. The WBS breaks down the project into smaller, more manageable units called work packages. Each work package represents a specific piece of work that needs to be completed in order to achieve the overall project goals. The WBS provides a clear, hierarchical structure that enables the project team to understand the relationships between different work packages and ensure that all necessary tasks are included in the project plan. It also provides a basis for creating a project schedule, budget, and resource plan, as well as for tracking progress and identifying potential risks and issues. Overall, the WBS is an essential tool for managing and controlling the Manpower Allocation and Planning System project to ensure its success.
+
+'''Tabular View'''
+{| class="wikitable"
+|-
+| Phase
+| Packages
+|-
+| Initiation /MNTSDEV 
+|* MNTSDEV: Evaluation & Recommendations 
+*Kickoff meeting 
+* Develop Project Paper 
+* Review of Related Systems 
+* Deliverable: Submit Project Paper 
+|-
+| Planning /MSYADD 
+|* MSYADD Requirements Meeting 
+* Determine Project Team 
+* Project Team Kickoff Meeting 
+* Develop Project Plan 
+* Submit Project Plan 
+* Milestone: Project Plan Approval/ Defense 
+|-
+| Execution/ MCSPROJ 
+|* Project Kickoff Meeting 
+* Design System 
+* MAPS Development: Sprint 1 
+* MAPS Development: Sprint 2 
+* MAPS Development: Sprint 3 
+* Testing Phase 
+* Install System 
+* User Training 
+* Go Live 
+|-
+| Control/ PROJMAN 
+|* Project Management 
+* Project Status Meetings 
+* Risk Management 
+* Update Project Management Plan 
+|-
+| Closeout 
+|* Audit Procurement 
+* Document Lessons Learned 
+* Update Files/Records 
+* Gain Formal Acceptance 
+* Archive Files/Documents 
+|}
 
 ==7.7 Scope Verification==
 The project team will use various techniques for scope verification to guarantee that the Manpower Allocation and Planning System deliverables satisfy the original scope. These methods include: 
 
 ===7.7.1 Quality Checklists===
-These lists will outline the specific requirements that each deliverable is met in 
+These lists will outline the specific requirements that each deliverable is met in. 
 order to be accepted. The project team will use these checklists to verify that each deliverable meets all necessary criteria before moving forward. 
 
 ===7.7.2 Work Performance Measurements===
