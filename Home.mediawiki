@@ -449,6 +449,9 @@ By conducting this analysis, the project team can identify key stakeholders, und
 | They are the main client of the company who takes Traves as a contractor.  Notifying them about the project would be discreet and to one’s advantage for future references.  
 |}
 
+===6.4 Power Interest Grid for Stakeholder Analysis===
+![image](https://github.com/apcjlquesada/NUFv_2023_2024_T1_Manpower_Allocation_and_Planning_System/assets/130653261/15a2a0eb-eda5-4c3d-aa22-eabd22266812)
+
 
 =7. SCOPE MANAGEMENT PLAN=
 =8. COST MANAGEMENT PLAN=
