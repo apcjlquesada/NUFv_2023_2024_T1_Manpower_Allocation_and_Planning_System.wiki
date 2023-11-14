@@ -35,7 +35,7 @@
 | Macoroljc@student.apc.edu.ph
 |-
 | Romel Espineda
-| Product Owner
+| Project Sponsor
 | respineda28@yahoo.com
 |-
 | Jerico B. Rodriguez
@@ -88,8 +88,8 @@ The implementation of the Manpower Allocation and Planning System is a strategic
 | He is in charge of supervising the project and making sure it is finished within the specified timeframe.
 | John Carlo C. Macorol
 |-
-| Product Owner
-| He is in charge of supervising the project and making sure it is finished within the specified timeframe.
+| Project sponsor
+| He is in charge of securing necessary resources, aligning the project with organizational goals, and actively championing the project throughout its lifecycle
 | Romel Espineda
 |-
 | Developers
@@ -489,9 +489,9 @@ The following roles and responsibilities have been assigned in relation to scope
 | John Carlo Macorol
 | The project manager is responsible for defining and documenting the scope of the project, as well as controlling and approving scope changes. 
 |-
-| Product Owner
+| Project sponsor
 | Romel Espineda
-| The product owner is responsible for representing the needs and priorities of the stakeholders, and for ensuring that the project delivers value to the business. 
+| The project sponsor is responsible for representing the needs and priorities of the stakeholders, and for ensuring that the project delivers value to the business. 
 |-
 | Development Team
 | Lindsey Rimorin, Jerico Rodriguez, Martin Gabrielle Restua 
