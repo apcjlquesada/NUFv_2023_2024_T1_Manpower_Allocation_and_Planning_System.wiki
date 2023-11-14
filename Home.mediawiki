@@ -48,7 +48,7 @@
 | Restuame@student.apc.edu.ph
 |-
 | Lindsey R. Rimorin
-| Documentation Manager
+| Developer
 | Rimorinlr@student.apc.edu.ph
 |}
 
@@ -96,8 +96,8 @@ The implementation of the Manpower Allocation and Planning System is a strategic
 | Their responsibility involves creating the project deliverables and collaborating with the team to guarantee the project's success.
 | Jerico B. Rodriguez, Martin Gabrielle E. Restua
 |-
-| Documentation Manager
-| She oversees the management of project documentation, ensuring its completeness and accuracy.
+| Developer
+| She oversees the management of project documentation, ensuring its completeness and accuracy based on the updates of the system.
 | Lindsey R. Rimorin
 |-
 | Project Adviser
