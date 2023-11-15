@@ -1,0 +1,277 @@
+COMMUNICATION MANAGEMENT PLAN 
+Manpower Allocation and Planning System (MAPS) for Traves Maintenance and Services inc. 
+ 
+ 
+ 
+ 
+Traves Maintenance and Services Inc. 
+095 B STANFORD STREET CUBAO, Quezon City, Philippines 
+ 
+ 
+ 
+12/09/2023 
+
+
+
+
+
+
+
+
+
+
+Table of Contents
+
+Introduction	2
+Communications Management Approach	3
+Communications Management Constraints	4
+Roles	4
+Project Team Directory	5
+Communication Methods and Technologies	6
+Communication Flow Chart	8
+Guidelines for Meetings	9
+Communication Standards	9
+Communication Escalation Process	10
+Glossary of Communication Terminology	11
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Introduction
+The Communications Management Plan is an important element component since it it enables the NUFVDEV team to form communication strategies and adhere to process that supports clear communication towards the parties involved such as the stakeholders in order to establish a shared understanding among the project team on the essential actions and processes required to assist in crucial connections among individuals, ideas, and information necessary for Manpower Allocation and Planning System’s  success.
+The details regarding the project is addressed through an outline like project updates, progress reports, and risk as well as a well-defined conflict resolution protocol that promptly that addresses any challenges.
+
+The plan defines the methods of communication that will be used to keep all stakeholders informed timely and accurately.
+
+The plan addresses the unique needs of each stakeholder, including accessibility and language requirements to ensure  effective communication.
+
+ The plan details the communication processes within the project to facilitate efficient information exchange among team members and stakeholders to establish coherence among  stakeholders and the team.
+ 
+ Communications Management Approach
+This involves communication strategies and processes to ensure clear and timely communication among stakeholders, that contributes to a shared understanding for the success of the Manpower Allocation and Planning System.
+
+Through push communication, information will be actively sent to the  client without them having to request it to make it sure that they have timely access to project information and updates through the means of written documents such as emails, reports, and project documentation. 
+
+Formal communications are conducted, through the means of onsite or online medium depending on the stakeholders’ convenience where the team meets the key stakeholders to assess the project requirements making sure that objectives and goals are aligned with what is needed.
+
+A responsive strategy will also be utilized into the project’s development for obtaining critical responses and addressing communication-related challenges, misunderstandings, or issues that may impede progress between the client and the development team in order to promote an active and progressive communication process.
+
+Communications Management Constraints   
+
+Time and Availability  - The availability of the client due to the nature of their work schedule as well as the time they could provide to the team may hinder communication and immediate actions for the development team. This constraint also applies to the team who could also possibly have prior commitments and other responsibilities that needs to be met.
+
+Limited Financial Resources -  Budgetary limitations of the team may affect onsite communication which may impede the information that can be accessed through personal and onsite meetings.
+
+
+
+
+
+
+
+
+
+
+Roles 
+
+Roles
+Responsibilities
+Project Sponsor
+The project sponsor holds the responsibility of providing overall leadership and support for the project. This includes securing necessary resources, aligning the project with organizational goals, and advocating for the project throughout its lifecycle. 
+Project Manager
+The project manager is responsible for the day-to-day management of the web app development project. This includes defining project scope, creating schedules, managing resources, and ensuring that the project stays on track. 
+Team Developer
+The team developer, or development team, is responsible for the actual creation and implementation of the web app. This includes tasks such as coding, testing, and debugging the application to ensure that it meets the specified requirements. The team developer works closely with the project manager to understand project goals, timelines, and technical constraints. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Project Team Directory
+
+The table below contains the contact information which contains the email addresses of the persons in the MAPS project. 
+
+
+Name
+Email
+Role
+John Carlo C. Macorol
+Macoroljc@student.apc.edu.ph
+Project Manager
+Romel Espineda
+respineda28@yahoo.com
+Project Sponsor
+Jerico B. Rodriguez
+Rodriguezjb@student.apc.edu.ph
+Developer 
+Martin Gabrielle E. Restua
+Restuame@student.apc.edu.ph
+Developer
+Lindsey R. Rimorin
+Rimorinlr@student.apc.edu.ph
+Developer
+
+
+
+Communication Methods and Technologies
+
+It is necessary to conduct a thorough evaluation of the advantages and disadvantages of each communication method and technology to ensure the prompt and efficient delivery of essential information to stakeholders. This encompasses the identification of appropriate approaches for disseminating updates, progress reports, and other pertinent project details.For Manpower Allocation and Planning System to be completed successfully, the developers considered the following prior to the initiation phase:
+
+The medium of communication must be within the project’s allocated resources and funds.
+Accessible and simple communication methods such as Zoom and Microsoft teams are preferable for the stakeholders in effectively communicating.
+The type of information being conveyed, In cases involving sensitive or confidential data, secure measures such as encryption may be necessary.
+Presentations can be used to communicate project progress and updates to stakeholders. It can be done in person or virtually, depending on the needs of the stakeholders.
+
+Communications Matrix
+The table below shows the communications requirements of the Manpower Allocation and Planning System.
+
+
+Channel
+From
+To
+Type
+Frequency
+Format Used
+Delivery Media
+Project Planning
+Project Manager, I.T Team
+Project Sponsor
+Meeting
+Beginning of the project and (Initiation and Planning)
+Formal
+Zoom and Microsoft teams
+Release Planning
+Project Manager, I.T Team
+Project Sponsor
+Meeting
+Beginning of the project and (Initiation and Planning)
+Formal
+Zoom and Microsoft teams
+Sprint Planning
+Project Manager
+I.T Team
+Meeting
+Weekly
+Informal
+Onsite, Microsoft teams, and social media
+Management Process
+Project Manager, I.T Team
+Project Sponsor
+Deliverables
+Once a week or as needed
+Document
+Gmail, Social Media
+Project Deliverables & Updates
+Project Manager
+I.T Team
+Deliverables
+Twice a week or as needed
+Document
+Microsoft Teams, Google space, and Github
+Project Backlogs
+Project Manager
+I.T Team
+Meeting
+Once a week or as needed
+Document and Informal
+Microsoft Teams, Google space, and Github
+
+
+
+
+Communication Flow Chart
+
+
+
+Guidelines for Meetings
+
+By following these guidelines, meetings related to the Manpower Allocation and Planning System can be productive, efficient, and effective in achieving the project's goals.
+1. Set an Agenda: Before the meeting, create an agenda that outlines the topics to be discussed and the goals of the meeting. Share the agenda with all attendees in advance so they can come prepared.
+
+2. Invite Relevant Stakeholders: Invite only those stakeholders who are relevant to the meeting's purpose. This will ensure that the meeting is productive and focused.
+
+3. Start and End on Time: Start the meeting on time and end it on time. This shows respect for everyone's time and ensures that the meeting stays on track.
+
+4. Encourage Participation: Encourage all attendees to participate in the meeting. This can be done by asking open-ended questions, soliciting feedback, and creating a safe and respectful environment.
+
+5. Assign Action Items: Assign action items to specific attendees and set deadlines for completion. This ensures that everyone knows what is expected of them and helps to keep the project on track.
+
+6. Follow Up: After the meeting, send a summary of the discussion and action items to all attendees. This ensures that everyone is on the same page and knows what is expected of them.
+
+
+Communication Standards
+
+For  Manpower Allocation and Planning System, the selected communication standards include: 
+
+Weekly Update Reports: 
+
+Applying a standard practice of weekly progress reports ensures regular updates on project development, challenges, and goals. This fosters transparency and keeps stakeholders always informed.
+
+
+Data Naming Convention:
+Consistent naming convention for data and documents ensures an efficient organization and retrieval of project related information. 
+
+Feedback Mechanism:
+
+Creating a systematic feedback process allows stakeholders and team members to give insights. This helps to improve that the quality of the project and its standard. It also  ensures the continuous improvement and adaptability throughout the project lifecycle.
+
+
+Project Management Platforms:  Collaboration tools such as OpenProject and GitHub makes it easier to access information and it also improves the coordination among the team and the client. 
+
+Communication Escalation Process
+The structured communication escalation process Manpower Allocation and Planning System (MAPS)has the following:
+
+1. Issue Identification:
+   - Arising issues related to the project and communication are initially reported to the the appropriate team member which is typically the developer.
+
+   - The developer will assess the situation and figure out a solution to the issue and will escalate this when deemed necessary.
+
+2. Team-Project Manager Resolution:
+   - If the developer is unable to solve the issue, it is escalated to the project manager.
+   -The project manager will work hand in hand with the developer and If  its unsuccessful, the issue is further escalated.
+
+3. Project Sponsor Reporting:
+   - The Project Manager evaluates the situation, takes appropriate actions, and further escalates the matter to the project sponsor. 
+   - The Project Sponsor reviews the matter and implements the necessary actions for resolution.
+
+
+This ensures a systematic and hierarchical approach to address and resolve communication-related challenges within MAPS.
+
+
+Glossary of Communication Terminology
+
+
+
+Communications Management Plan: Outlines communication strategies and protocols for stakeholders and the project team.
+
+Stakeholder:  An individual, internal or external, with an interest in or affected by the project, program, or organization.
+
+Communication Flowchart: Visual representation illustrating information flow throughout the project.
+
+Communication Escalation Process:  Resolves conflicts or issues related to communication.
+
+Communication Standards: Guidelines defining methods, channels, and formats for information exchange.
+
+Communication Constraints: Factors limiting the effectiveness of project communications.
+
+Communication Approaches:** Specific methods and strategies for conveying information to project stakeholders.
+
+
