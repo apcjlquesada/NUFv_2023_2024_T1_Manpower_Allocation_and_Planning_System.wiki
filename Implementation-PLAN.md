@@ -44,18 +44,18 @@ Traves Maintenance and Services Inc.
 ## Table of Contents 
 
 
-*6.11.1 Executive Summary	
-*6.11.2 Transition Approach	
-*6.11.3 Transition Team Organization	
-*6.11.4 Workforce Transition	
-*6.11.5 Workforce Execution During Transition	
-*6.11.6 Subcontracts	
-*6.11.7 Property Transition	
-*6.1.7.1 Intellectual Property:	
-*6.1.7.2 User Accounts and Passwords:	
-*6.11.8 Knowledge Transfer	
-*6.11.9 Schedule	
-*6.11.10 Handover and Acceptance	
+* 6.11.1 Executive Summary	
+* 6.11.2 Transition Approach	
+* 6.11.3 Transition Team Organization	
+* 6.11.4 Workforce Transition	
+* 6.11.5 Workforce Execution During Transition	
+* 6.11.6 Subcontracts	
+* 6.11.7 Property Transition	
+* 6.1.7.1 Intellectual Property:	
+* 6.1.7.2 User Accounts and Passwords:	
+* 6.11.8 Knowledge Transfer	
+* 6.11.9 Schedule	
+* 6.11.10 Handover and Acceptance	
 
  
 
