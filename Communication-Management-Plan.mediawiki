@@ -1,4 +1,4 @@
-COMMUNICATION MANAGEMENT PLAN 
+#COMMUNICATION MANAGEMENT PLAN 
 Manpower Allocation and Planning System (MAPS) for Traves Maintenance and Services inc. 
  
  
@@ -20,7 +20,7 @@ Traves Maintenance and Services Inc.
 
 
 
-Table of Contents
+##Table of Contents
 
 Introduction	2
 Communications Management Approach	3
@@ -48,7 +48,7 @@ Glossary of Communication Terminology	11
 
 
 
-Introduction
+##Introduction
 The Communications Management Plan is an important element component since it it enables the NUFVDEV team to form communication strategies and adhere to process that supports clear communication towards the parties involved such as the stakeholders in order to establish a shared understanding among the project team on the essential actions and processes required to assist in crucial connections among individuals, ideas, and information necessary for Manpower Allocation and Planning System’s  success.
 The details regarding the project is addressed through an outline like project updates, progress reports, and risk as well as a well-defined conflict resolution protocol that promptly that addresses any challenges.
 
@@ -58,7 +58,7 @@ The plan addresses the unique needs of each stakeholder, including accessibility
 
  The plan details the communication processes within the project to facilitate efficient information exchange among team members and stakeholders to establish coherence among  stakeholders and the team.
  
- Communications Management Approach
+##Communications Management Approach
 This involves communication strategies and processes to ensure clear and timely communication among stakeholders, that contributes to a shared understanding for the success of the Manpower Allocation and Planning System.
 
 Through push communication, information will be actively sent to the  client without them having to request it to make it sure that they have timely access to project information and updates through the means of written documents such as emails, reports, and project documentation. 
@@ -67,7 +67,7 @@ Formal communications are conducted, through the means of onsite or online mediu
 
 A responsive strategy will also be utilized into the project’s development for obtaining critical responses and addressing communication-related challenges, misunderstandings, or issues that may impede progress between the client and the development team in order to promote an active and progressive communication process.
 
-Communications Management Constraints   
+##Communications Management Constraints   
 
 Time and Availability  - The availability of the client due to the nature of their work schedule as well as the time they could provide to the team may hinder communication and immediate actions for the development team. This constraint also applies to the team who could also possibly have prior commitments and other responsibilities that needs to be met.
 
@@ -82,7 +82,7 @@ Limited Financial Resources -  Budgetary limitations of the team may affect onsi
 
 
 
-Roles 
+##Roles 
 
 Roles
 Responsibilities
@@ -105,7 +105,7 @@ The team developer, or development team, is responsible for the actual creation 
 
 
 
-Project Team Directory
+##Project Team Directory
 
 The table below contains the contact information which contains the email addresses of the persons in the MAPS project. 
 
@@ -131,7 +131,7 @@ Developer
 
 
 
-Communication Methods and Technologies
+##Communication Methods and Technologies
 
 It is necessary to conduct a thorough evaluation of the advantages and disadvantages of each communication method and technology to ensure the prompt and efficient delivery of essential information to stakeholders. This encompasses the identification of appropriate approaches for disseminating updates, progress reports, and other pertinent project details.For Manpower Allocation and Planning System to be completed successfully, the developers considered the following prior to the initiation phase:
 
@@ -140,7 +140,7 @@ Accessible and simple communication methods such as Zoom and Microsoft teams are
 The type of information being conveyed, In cases involving sensitive or confidential data, secure measures such as encryption may be necessary.
 Presentations can be used to communicate project progress and updates to stakeholders. It can be done in person or virtually, depending on the needs of the stakeholders.
 
-Communications Matrix
+##Communications Matrix
 The table below shows the communications requirements of the Manpower Allocation and Planning System.
 
 
@@ -197,11 +197,11 @@ Microsoft Teams, Google space, and Github
 
 
 
-Communication Flow Chart
+##Communication Flow Chart
 
 
 
-Guidelines for Meetings
+##Guidelines for Meetings
 
 By following these guidelines, meetings related to the Manpower Allocation and Planning System can be productive, efficient, and effective in achieving the project's goals.
 1. Set an Agenda: Before the meeting, create an agenda that outlines the topics to be discussed and the goals of the meeting. Share the agenda with all attendees in advance so they can come prepared.
@@ -217,7 +217,7 @@ By following these guidelines, meetings related to the Manpower Allocation and P
 6. Follow Up: After the meeting, send a summary of the discussion and action items to all attendees. This ensures that everyone is on the same page and knows what is expected of them.
 
 
-Communication Standards
+##Communication Standards
 
 For  Manpower Allocation and Planning System, the selected communication standards include: 
 
@@ -236,7 +236,7 @@ Creating a systematic feedback process allows stakeholders and team members to g
 
 Project Management Platforms:  Collaboration tools such as OpenProject and GitHub makes it easier to access information and it also improves the coordination among the team and the client. 
 
-Communication Escalation Process
+##Communication Escalation Process
 The structured communication escalation process Manpower Allocation and Planning System (MAPS)has the following:
 
 1. Issue Identification:
@@ -256,7 +256,7 @@ The structured communication escalation process Manpower Allocation and Planning
 This ensures a systematic and hierarchical approach to address and resolve communication-related challenges within MAPS.
 
 
-Glossary of Communication Terminology
+##Glossary of Communication Terminology
 
 
 
