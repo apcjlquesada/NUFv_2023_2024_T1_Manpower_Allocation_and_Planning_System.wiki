@@ -33,13 +33,13 @@ Traves Maintenance and Services Inc.
 ### Table of Contents 
 
 
-6.8 Quality Management Plan	2
-6.8.1 Introduction:	2
-6.8.2 Quality Management Approach:	2
-6.8.3 Quality Requirements / Standards:	2
-6.8.4 Quality Assurance:	3
-6.8.5 Quality Control:	4
-6.8.6 Quality Control Measurements:	4
+* 6.8 Quality Management Plan	
+* 6.8.1 Introduction:	
+* 6.8.2 Quality Management Approach:	
+* 6.8.3 Quality Requirements / Standards:	
+* 6.8.4 Quality Assurance:	
+* 6.8.5 Quality Control:	
+* 6.8.6 Quality Control Measurements:	
 
 
 
