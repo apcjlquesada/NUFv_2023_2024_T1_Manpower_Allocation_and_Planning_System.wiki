@@ -22,17 +22,17 @@ Traves Maintenance and Services Inc.
 
 ##Table of Contents
 
-Introduction	2
-Communications Management Approach	3
-Communications Management Constraints	4
-Roles	4
-Project Team Directory	5
-Communication Methods and Technologies	6
-Communication Flow Chart	8
-Guidelines for Meetings	9
-Communication Standards	9
-Communication Escalation Process	10
-Glossary of Communication Terminology	11
+*Introduction	
+*Communications Management Approach	
+*Communications Management Constraints	
+*Roles	
+*Project Team Directory	
+*Communication Methods and Technologies	
+*Communication Flow Chart	
+*Guidelines for Meetings	
+*Communication Standards	
+*Communication Escalation Process	
+*Glossary of Communication Terminology	
 
 
 
