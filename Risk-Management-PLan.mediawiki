@@ -1,0 +1,148 @@
+#Risk MANAGEMENT PLAN 
+Manpower Allocation and Planning System (MAPS) for Traves Maintenance and Services inc. 
+ 
+ 
+ 
+ 
+Traves Maintenance and Services Inc. 
+095 B STANFORD STREET CUBAO, Quezon City, Philippines 
+ 
+ 
+ 
+12/09/2023 
+
+
+
+
+
+
+
+
+
+
+##Table of Contents
+
+*Introduction	
+*Top Three Risks	
+*Risk Management Approach	
+*Risk Identification	
+*Risk Qualification and Prioritization	
+*Risk Monitoring Plan	
+*Risk Monitoring Process	
+*Risk Monitoring Tools	
+*The Manpower Allocation and Planning System risk management strategy	
+*Risk Mitigation and Avoidance	
+*Risk Register	
+
+
+
+
+
+
+
+
+
+
+
+
+##Introduction 
+Risk management is a crucial process which is needed to identify, analyze, evaluate, and mitigate the possible risks and issues in project development. And with that, the developers will form their approach to risk management to carefully identify the steps to ensure the successful execution of the web application Manpower Allocation and Planning System (MAPS).
+ 
+##Top Three Risks
+The top three risks recognized for MAPS are the following:
+Data Security Risks – potential unauthorized access to service details, service reports and personal information of the employees using MAPS.
+Technical Risks – issues like inaccurate data inputs and software bugs, which may affect service scheduling and allocation.
+Operational Risks – Challenges in managing technician leaves and which may affect technician availability and allocation.
+
+#Risk Management Approach
+
+##Risk Identification: The team will identify potential risk by analyzing Manpower Allocation and Planning System’s project requirements, objectives, and scope. This will help identify the risks associated with data security, technical issues, and operational difficulties.
+Risk Evaluation: After the team identifies the potential risks of the development, a comprehensive breakdown will be conducted to assess the probability and impact associated with each risk and prioritize them for resource allocation and mitigation accordingly. 
+Risk Management: The team will be creating a risk mitigation plan by incorporating strategies encompassing strategic measures such as contingency plans for continuity of operations, security measures, and security risk assessment.
+Risk Tracking: To complete the risk management process throughout development, the risk will be monitored actively and will be managed by regularly reviewing and updating the risk management plan to provide a dynamic approach to address potential problems that may arise, especially with scheduling of the technicians to a service.
+
+##Risk Identification
+Risk identification is a crucial phase in effective risk management for the Manpower Allocation and Planning System (MAPS). The team will implement the following steps to identify and address potential risks associated with development:
+
+Examine the project requirements, objectives, and scope to identify potential risks in system functionality, data security, and operational processes.
+Evaluate external factors that may impact MAPS development, including changes in the company regulations and business practices, emerging technologies, and evolving industry standards.
+Classify identified risks into distinct categories, such as data security risks, technical risks, and operational risks, to facilitate targeted risk management strategies.
+Prioritize risks based on criterias and on an assessment of their probability and potential impact on the successful development and deployment of MAPS.
+Constantly devise strategies that will mitigate and eliminate any issues that can arise by formulating contingency plans, security measures, and operational protocols to address the prioritized risks effectively.
+
+
+
+
+
+##Risk Qualification and Prioritization
+To qualify and prioritize risks, the project team will use the following criteria and matrix:
+Probability: The likelihood of the risk occurring.
+Impact: The potential consequences of the risk.
+Detectability: The ease of detecting the risk.
+Controllability: The ability to control or mitigate the risk.
+
+
+![asdad](https://github.com/apcjlquesada/NUFv_2023_2024_T1_Manpower_Allocation_and_Planning_System/assets/54613173/6d7b13cb-f072-4d85-b4e0-c0f4f94f5764)
+
+
+The Risk Management Plan will be reviewed and updated regularly throughout the project's lifecycle. The project team will take proactive measures to mitigate the identified risks, with a specific focus on enhancing the controllability of Data Security Risks related to potential unauthorized access. This is crucial to ensure the successful implementation of MAPS and safeguard sensitive information.
+
+
+##Risk Monitoring Plan
+The purpose of this Risk Monitoring Plan is to outline the process for monitoring and controlling risks associated with the implementation of the Manpower Allocation and Planning System (MAPS). This plan will help the project team to identify new risks, assess their impact, and take appropriate actions to mitigate them.
+
+##Risk Monitoring Process
+The following steps will be taken to monitor and control risks:
+1. Risk Identification: The project team will continuously monitor the project environment and identify new risks that may arise during the project's lifecycle. This will be done through regular meetings, status reports, and risk assessments.
+2. Risk Assessment: Once a new risk is identified, the project team will assess its probability, impact, detectability, and controllability. This will help to prioritize risks and determine the appropriate response.
+3. Risk Response Planning: Based on the risk assessment, the project team will develop a response plan for each identified risk. The response plan will include specific actions to mitigate the risk, assign responsibilities, and establish timelines.
+4. Risk Monitoring and Control: The project team will continuously monitor the identified risks and their response plans. This will be done through regular status reports, meetings, and risk assessments. If a risk materializes, the response plan will be executed, and the risk will be controlled.
+5. Risk Reporting: The project team will report on the status of identified risks and their response plans to the project sponsor and stakeholders. This will be done through regular status reports and meetings.
+
+##Risk Monitoring Tools
+The following tools will be used to monitor and control risks:
+1. Risk Register: A risk register will be maintained to document all identified risks, their probability, impact, detectability, and controllability, as well as their response plans.
+2. Status Reports: Regular status reports will be prepared to update the project sponsor and stakeholders on the status of identified risks and their response plans.
+3. Meetings: Regular meetings will be held to discuss the status of identified risks and their response plans, as well as to identify new risks.
+
+The Risk Monitoring Plan will be reviewed and updated regularly throughout the project's lifecycle. The project team will take proactive measures to monitor, and control identified risks and ensure the successful implementation of MAPS.
+
+The Manpower Allocation and Planning System risk management strategy
+
+
+Risk Identification: The team will identify potential risk by analyzing project requirements, objectives, and scope. This will help identify the risks associated with data security, technical issues, and operational difficulties.
+
+
+
+
+
+ 
+##Risk Mitigation and Avoidance
+
+With the identified risks that our system could potentially face, the team will conduct the following:
+
+Establish a comprehensive mitigation and avoidance plan that incorporates the industry practices and compliance standards to proactively address any regulatory changes or legal requirements, mitigating the outlined risks and potential legal issues.
+Develop a contingency plan including a backup and disaster recovery plan and regular security audits to ensure contingency and minimization of impacts such as system failure and data breaches.
+
+The key considerations and options for risk mitigation and avoidance are as follows:
+Risk assessment: conducting a thorough risk assessment at the beginning of the project to identify potential risks, prioritizing risks based on their likelihood and impact on the project.
+Risk mitigation and project contingency planning: Developing a detailed mitigation plan with specific strategies for each identified risk. Assigning responsibility for each mitigation strategy to a specific team member or stakeholder.
+Communication: Effective communication between development team members to regularly monitor the project's progress and updating the risk mitigation plan as needed.
+Resource management: Ensuring that sufficient resources are allocated to the project
+
+##Risk Register
+
+The team will keep a risk register that documents all identified risks which includes the risk description, Likelihood, Impact, Risk level, Mitigation Strategy, and owner. This register will be consistently updated throughout the development process, ensuring effective risk management. The following criteria will be utilized to maintain the project's risk register:
+
+Risk ID: A unique identifier used for tracking and reference purposes within the risk management process.
+Risk Description: A clear and concise explanation of the nature and potential consequences of the identified risk, providing essential details for understanding and addressing the risk.
+Likelihood: The probability or chance of the risk event occurring, helping to assess the possibility of its impact on the project.
+Impact: The potential effect or consequence of the risk event on the project's objectives, resources, or stakeholders, aiding in the evaluation of its significance.
+Risk Level: The overall assessment of the risk based on its likelihood and impact, determining its priority for mitigation and management efforts.
+Owner: The individual or team responsible for overseeing the management and mitigation of the risk, ensuring accountability and effective resolution.
+
+
+![Capture121](https://github.com/apcjlquesada/NUFv_2023_2024_T1_Manpower_Allocation_and_Planning_System/assets/54613173/a22619b2-e8cc-49ac-af71-a52d18952959)
+
+
+In this risk register, each risk is assigned a unique ID, and its likelihood and impact are assessed on a scale of low, medium, or high. Mitigation strategies are developed for each risk, and responsibility for each strategy is assigned to a specific team member or stakeholder. The risk register is regularly monitored and updated throughout the project's lifecycle to ensure that risks are effectively managed.
