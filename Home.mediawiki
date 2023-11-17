@@ -660,8 +660,211 @@ Traves Maintenance and Services Incorporated have in best interest to manage the
 - Regular cost reports will be prepared and shared with stakeholders, including the project sponsor, project team, and management.
 
 ===8.2 Measuring Project Costs===
-[[File: https://github.com/apcjlquesada/NUFv_2023_2024_T1_Manpower_Allocation_and_Planning_System/blob/main/documentation/projman/Screenshot%202023-11-18%20003933.png | thumb | upright | right | alt= | caption ]]
 
+![Screenshot 2023-11-18 003933](https://github.com/apcjlquesada/NUFv_2023_2024_T1_Manpower_Allocation_and_Planning_System/assets/148313318/88872e89-aef5-4ef6-b8c6-683840e56ef9)
+
+The Cost Management Plan for the Manpower Allocation and Planning System project will use Earned Value Management (EVM) to have a detailed approach on measuring project costs. This will involve capturing and reporting on various Earned Value metrics, such as:
+
+# Budgeted Cost of Work Scheduled (BCWS) or Planned Value (PV) - This measures the budgeted costs of the work that was planned to be completed at a specific point in time.
+
+To calculate the BCWS or Planned Value, OpenProject will  multiply the total labor cost of the WBS by its percentage of completion.
+
+![image](https://github.com/apcjlquesada/NUFv_2023_2024_T1_Manpower_Allocation_and_Planning_System/assets/148313318/444bc6d8-132b-4b14-a4f4-e5030c922a19)
+
+# Budgeted Cost of Work Performed (BCWP) or Earned Value (EV) - This measures the budgeted costs of the work that has actually been completed at a specific point in time.
+
+To calculate the Budgeted Cost of Work Performed (BCWP) or Earned Value (EV),
+we need to know the percentage of work completed for each task or WBS element.
+![image](https://github.com/apcjlquesada/NUFv_2023_2024_T1_Manpower_Allocation_and_Planning_System/assets/148313318/6b670d5a-0289-4a92-b80d-a4e00a270dbd)
+
+# Actual Cost of Work Performed (ACWP) or Actual Cost (AC) - This measures the actual costs incurred for the work that has been completed at a specific point in time.
+
+![image](https://github.com/apcjlquesada/NUFv_2023_2024_T1_Manpower_Allocation_and_Planning_System/assets/148313318/c2bbe68b-e04c-4f5c-918f-5f41ffff2bd3)
+
+These metrics will be used to perform cost variance analysis (CV), schedule performance index (SPI), and cost performance index (CPI) to measure the project's cost performance over time.
+
+## Cost Variance (CV) measures the difference between the actual cost and the planned cost of the project. It is calculated by subtracting the actual cost from the planned cost. A negative CV indicates that the project is over budget, while a positive CV indicates that the project is under budget.
+
+To compute the Cost Variance (CV), we need to subtract the Actual Cost of Work.
+
+![image](https://github.com/apcjlquesada/NUFv_2023_2024_T1_Manpower_Allocation_and_Planning_System/assets/148313318/49012044-a1db-4ca8-9fce-32bcbf504321)
+
+##  Schedule Performance Index (SPI) measures the project's schedule performance by comparing the planned schedule to the actual schedule. This index is calculated as the ratio of the BCWP to the BCWS. It is calculated by dividing the earned value by the planned value. A value of 1 indicates that the project is on schedule, while a value less than 1 indicates that the project is behind schedule, and a value greater than 1 indicates that the project is ahead of schedule.
+
+![image](https://github.com/apcjlquesada/NUFv_2023_2024_T1_Manpower_Allocation_and_Planning_System/assets/148313318/33239e6a-504a-40e8-b36f-2684efbef805)
+
+## c) Cost Performance Index (CPI) measures the project's cost performance by comparing the actual cost to the planned cost. This index is calculated as the ratio of the BCWP to the ACWP. It is calculated by dividing the earned value by the actual cost. A value of 1 indicates that the project is on budget, while a value less than 1 indicates that the project is over budget, and a value greater than 1 indicates that the project is under budget.
+
+To calculate the Cost Performance Index (CPI), we need to divide Earned Value to the Actual Cost.
+![image](https://github.com/apcjlquesada/NUFv_2023_2024_T1_Manpower_Allocation_and_Planning_System/assets/148313318/5fbeddea-45b2-4ffe-b6a1-73abc202ac7f)
+
+In summary, the Cost Management Plan will ensure that the project costs are effectively monitored and controlled throughout the project’s lifecycle by using Earned Value Management metrics, schedule performance index, and cost performance index. These metrics will help the team in investigating where the project underperforms enabling the team to take proper corrective actions to bring the project back within schedule and budget.
+
+===Reporting Format===
+The reporting format for the cost management plan of the Manpower Allocation and Planning System project would be in a detailed spreadsheet or table. This format would include all information about the project budget, actual costs incurred, projected costs, and any variances or discrepancies.
+
+The team will ensure that the format would be easily understandable and accessible to the project team, stakeholders and project sponsor. Full transparency will be observed in order to uphold integrity in the project.
+
+The reporting format for the cost management plan of the Manpower Allocation and Planning System project would include the following elements:
+
+#Executive Summary
+
+- A brief overview of the cost management plan, including the project's overall budget, any major cost variances or issues, and any actions taken to address them.
+
+#Budget Overview
+
+- A detailed breakdown of the project's budget, including the total project cost, the cost of each phase or deliverable, and the costs associated with each project resource (e.g., labor, materials, equipment, etc.).
+
+#Cost Variance Analysis:
+
+- A detailed analysis of any variances between the project's actual costs and the budgeted costs. This should include a detailed explanation of the causes of the variances, the impact on the project, and any actions taken to address them.
+
+#Budget Forecast:
+
+- A projection of the project's future costs, including any potential cost variances and their potential impact on the project.
+
+#Cost Management Metrics:
+
+- A set of key performance indicators (KPIs) that provide a snapshot of the project's cost performance, including cost variance, cost performance index (CPI), and schedule performance index (SPI).
+
+#Approval and Sign-off:
+
+- A section for the project manager and other key stakeholders to review, approve, and sign off on the cost management plan.
+
+# Appendices:
+
+- Any additional documentation or supporting materials, such as detailed cost breakdowns, invoices, or change request forms.
+
+This will serve as our general outline, and the reporting format would and should vary depending on the specific needs of the project. However, it would continue to provide a complete overview of the project's cost management and performance in order to help us make informed decisions.
+
+===Cost Variance Response Process===
+The Cost Variance Response process for Manpower Allocation and Planning System will be executed as follows:
+
+#Control Thresholds:
+
+· Multiple control thresholds will be established for cost variance, set at 5%, 10%, and 15% of the total project budget.
+· Triggering any of these thresholds will be deemed a cost variance.
+#Identification of Variance:
+
+· The Project Manager will be tasked with identifying cost variances and reporting them to the Project Sponsor.
+· Earned Value Metrics and other cost management tools will be utilized for identification and tracking.
+
+#Analysis of Variance:
+
+· The Project Manager will conduct a thorough analysis of the variance to pinpoint the root cause and develop corrective action options.
+· Consideration will be given to the impact of the variance on the project schedule and scope.
+
+#Presentation of Options:
+
+· The Project Manager will present corrective action options to the Project Sponsor, aligned with the root cause and impact on the project schedule and scope.
+
+#Approval of Corrective Action:
+
+· The Project Sponsor will review the options and approve an appropriate action to realign the project with the budget.
+· Possible actions may include budget adjustments, scope or quality reductions, or other corrective measures.
+
+# Implementation of Corrective Action:
+
+· The Project Manager will implement the approved corrective action and closely monitor the outcomes.
+· Adjustments to the project schedule and budget will be made accordingly.
+
+#Reporting:
+· The Project Manager will include information on cost variance, the corrective action taken, and results in the Monthly Project Status Report.
+· Regular updates on the project budget and schedule will also be provided.
+
+===Cost Change Control Process===
+The cost change control process involves the following steps:
+
+#Identification of the Cost Change:
+· Proposed changes to the project budget or costs must be identified and documented using a cost change request form.
+
+#Analysis of the Cost Change:
+· The project team will analyze the proposed change to determine its potential impact on the project schedule, resources, and overall budget.
+
+#Approval of the Cost Change:
+· The cost change request will undergo review and approval by the project sponsor and other relevant stakeholders.
+
+#Implementation of the Cost Change:
+· Once approved, the cost change will be implemented in alignment with the project schedule and budget
+
+#Tracking and Monitoring of the Cost Change:
+· The project team will track and monitor the impact of the cost change on the project schedule and budget, making necessary adjustments to ensure the project remains on track.
+
+# Reporting on the Cost Change:
+· The cost change, along with any pertinent financial information and corrective actions taken, will be reported in the monthly project status report.
+The cost change control process is designed to ensure that any alterations to the project budget or costs are identified, analyzed, and approved promptly. This proactive approach aims to minimize the impact of cost changes on the project schedule and budget, ensuring that the project stays aligned with its objectives.
+
+===Project Budget===
+{| class="wikitable"
+|+ Budget Summary
+|-
+| Project Component
+| Component Cost 
+|-
+| Server Hardware Components
+| 
+|-
+| Processor (CPU):
+| P28,000.00
+|-
+| Motherboard:
+| P10,000.00
+|-
+| RAM:
+| P8,000.00
+|-
+| Storage (SSD for OS and HDD for Data):
+| P14,500.00
+|-
+| Power Supply Unit (PSU)
+| P10,000.00
+|-
+| Chassis/Case
+| P12,000.00
+|-
+| Power Supply Unit (PSU)
+| P10,000.00
+|-
+| Power Supply Unit (PSU)
+| P10,000.00
+|-
+| Power Supply Unit (PSU)
+| P10,000.00
+|-
+| Power Supply Unit (PSU)
+| P10,000.00
+|-
+| Power Supply Unit (PSU)
+| P10,000.00
+|-
+| Power Supply Unit (PSU)
+| P10,000.00
+|-
+| Power Supply Unit (PSU)
+| P10,000.00
+|-
+| Power Supply Unit (PSU)
+| P10,000.00
+|-
+| Power Supply Unit (PSU)
+| P10,000.00
+|-
+| Power Supply Unit (PSU)
+| P10,000.00
+|-
+| Power Supply Unit (PSU)
+| P10,000.00
+|-
+| Power Supply Unit (PSU)
+| P10,000.00
+|-
+| Power Supply Unit (PSU)
+| P10,000.00
+|-
+| Power Supply Unit (PSU)
+| P10,000.00
+|-
+|}
 
 
 
