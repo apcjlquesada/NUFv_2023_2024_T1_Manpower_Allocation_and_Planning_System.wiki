@@ -822,51 +822,83 @@ The cost change control process is designed to ensure that any alterations to th
 | Chassis/Case
 | P12,000.00
 |-
-| Power Supply Unit (PSU)
-| P10,000.00
+| Network Interface Card (NIC)
+| P2500.00
 |-
-| Power Supply Unit (PSU)
-| P10,000.00
+| Cooling Solution:
+| P5,000
 |-
-| Power Supply Unit (PSU)
-| P10,000.00
-|-
-| Power Supply Unit (PSU)
-| P10,000.00
-|-
-| Power Supply Unit (PSU)
-| P10,000.00
-|-
-| Power Supply Unit (PSU)
-| P10,000.00
-|-
-| Power Supply Unit (PSU)
-| P10,000.00
-|-
-| Power Supply Unit (PSU)
-| P10,000.00
-|-
-| Power Supply Unit (PSU)
-| P10,000.00
-|-
-| Power Supply Unit (PSU)
-| P10,000.00
-|-
-| Power Supply Unit (PSU)
-| P10,000.00
-|-
-| Power Supply Unit (PSU)
-| P10,000.00
-|-
-| Power Supply Unit (PSU)
-| P10,000.00
-|-
-| Power Supply Unit (PSU)
-| P10,000.00
+| Total:
+| ₱90,000
 |-
 |}
 
+{| class="wikitable"
+|+ Backup and Redundancy
+|-
+| External HDD
+| P8000
+|-
+| Total:
+| P8,000.00
+|-
+|}
 
+{| class="wikitable"
+|+ Software Licenses
+|-
+| Operating System(Ubuntu)
+| FREE
+|-
+| Remote Desktop
+| FREE
+|-
+| Firewall
+| FREE
+|-
+| Total:
+| FREE
+|-
+|}
+
+{| class="wikitable"
+|+ Development Fee
+|-
+| Project Manager (P42,000 per month x 14 mos.)
+| P588,000
+|-
+| Front-end Developer (P28,000 x 14mos.)
+| P392,000
+|-
+| 2 Back-end Developer (P35,000 x 14mos.)
+| P980,000
+|-
+| Total:
+| ₱1,960,000
+|-
+|}
+
+{| class="wikitable"
+|+ Indirect Cost
+|-
+| Electricity (P2000 x 14mos.)
+| P28,000
+|-
+| Internet (1500 x 14mos.)
+| P21,000
+|-
+| Transportation Allowance (P2000 x 4 employees x 14mos.)
+| P112,000
+|-
+| Office Space(P1000 x 4 employees x 14mos.)
+| P56,000
+|-
+| Total:
+| ₱217,000
+|-
+|}
+
+Overall Total : P2,275,000
 
 
 =9. SCHEDULE MANAGEMENT PLAN=
