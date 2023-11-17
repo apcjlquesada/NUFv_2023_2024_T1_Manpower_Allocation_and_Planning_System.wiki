@@ -635,7 +635,7 @@ The scope control process for the Manpower Allocation and Planning System will i
 # If the request is rejected, the project team will continue with the original scope. It is important to have a formalized process for making changes to the scope baseline in order to ensure that the project stays on track and within budget. Any changes to the scope should be carefully assessed and approved in order to avoid scope creeps and keep the project on track.  
 
 =8. COST MANAGEMENT PLAN=
-==INTRODUCTION==
+INTRODUCTION
 
 The Cost Management Plan associated with a Manpower Allocation and Planning System project are carefully designed to control all finance costs throughout the life of the project. This streamlined policy describes the specific policies, procedures, and standards that will govern the measurement, reporting, and implementation of project costs.
 
