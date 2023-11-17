@@ -641,7 +641,7 @@ The Cost Management Plan associated with a Manpower Allocation and Planning Syst
 
 The Cost Management Plan for the Manpower Allocation and Planning System project is designed to ensure that all costs associated with the project are effectively managed and controlled, so that the project can be completed within the approved budget. This will help ensure that the project is completed successfully and on time.
 
-==COST MANAGEMENT APPROACH==
+==8.1 COST MANAGEMENT APPROACH==
 Traves Maintenance and Services Incorporated have in best interest to manage the cost of this project effectively, therefore this document will be focusing on the detailed cost management based on these following principles:
 
 # Clear Definition of Costs
@@ -659,7 +659,8 @@ Traves Maintenance and Services Incorporated have in best interest to manage the
 #Reporting and Communication
 - Regular cost reports will be prepared and shared with stakeholders, including the project sponsor, project team, and management.
 
-===Measuring Project Costs===
+===8.2 Measuring Project Costs===
+[[File: | thumb | upright | right | alt= | caption ]]
 
 
 
